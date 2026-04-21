@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+ 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>Sathwik Reddy | DevOps Portfolio</title>
+ 
+<link rel="stylesheet" href="style.css">
+ 
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
+</head>
+ 
+<body>
+ 
+ 
+<!-- TERMINAL BACKGROUND -->
+ 
+<div class="terminal-background">
+ 
+<pre id="terminal-text">
+ 
+$ initializing infrastructure...
+$ docker build portfolio-image
+$ pushing image to registry...
+$ kubectl apply -f deployment.yaml
+$ creating pods...
+$ kubectl get pods
+$ service running on port 80
+$ ingress routing enabled
+$ deployment successful
+ 
+</pre>
+ 
+</div>
+ 
+ 
+ 
+<!-- NAVBAR -->
+ 
+<header>
+ 
+<div class="logo">
+<img src="./images.png" class="image">
+</div>
+ 
+<nav class="nav-links">
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+ 
+</header>
+ 
+ 
+ 
+<!-- HERO SECTION -->
+ 
+<section class="hero" id="about">
+ 
+<!-- LEFT SIDE -->
+ 
+<div class="hero-left">
+ 
+<h4>Hello, I'm</h4>
+ 
+<h1>Sathwik <span>Reddy</span></h1>
+ 
+<div class="socials">
+ 
+<a href="https://github.com/sathwikreddy12"><i class="fa-brands fa-github"></i></a>
+ 
+<a href="https://www.linkedin.com/in/ketha-sathwik-reddy-917485255/"><i class="fa-brands fa-linkedin"></i></a>
+ 
+<a href="mailto:sathwikreddy1120@gmail.com?subject=Portfolio%20Inquiry">
+<i class="fa-solid fa-envelope"></i>
+</a>
+ 
+</div>
+ 
+</div>
+ 
+ 
+ 
+<!-- CENTER IMAGE -->
+ 
+<div class="hero-center">
+ 
+<div class="image-container">
+ 
+<img src="profile.png" alt="Sathwik Reddy">
+ 
+</div>
+ 
+</div>
+ 
+ 
+<!-- RIGHT SIDE -->
+ 
+<div class="hero-right">
+ 
+<h1>DevOps <span>Engineer</span></h1>
+ 
+<p>
+I specialize in building scalable infrastructure, automating CI/CD pipelines,
+and deploying highly reliable applications using Docker, Kubernetes,
+and modern cloud platforms.
+</p>
+ 
+<div class="buttons">
+ 
+<button class="btn outline" onclick="openContact()">Hire Me</button>
+<button class="btn outline" onclick="openResume()">Resume</button>
+</div>
+ 
+</div>
+ 
+</section>
+ 
+ 
+<!-- RESUME POPUP -->
+ 
+<div id="resumeModal" class="resume-modal">
+ 
+<div class="resume-content">
+ 
+<span class="close-btn" onclick="closeResume()">&times;</span>
+ 
+<h2>My Resume</h2>
+ 
+<iframe src="resume.pdf" class="resume-frame"></iframe>
+ 
+<a href="resume.pdf" download class="download-btn">Download Resume</a>
+ 
+</div>
+ 
+</div>
+ 
+ 
+<!-- CONTACT POPUP -->
+ 
+<div id="contactModal" class="contact-modal">
+ 
+<div class="contact-content">
+ 
+<span class="close-btn" onclick="closeContact()">&times;</span>
+ 
+<h2>Contact Me</h2>
+ 
+<p class="contact-subtitle">
+Have an opportunity or collaboration in mind? Send me a message.
+</p>
+ 
+<form action="https://formspree.io/f/mzdjbpwz" method="POST">
+ 
+<!-- email subject -->
+<input type="hidden" name="_subject" value="New message from portfolio">
+ 
+<!-- disable captcha -->
+<input type="hidden" name="_captcha" value="false">
+ 
+<input type="text" name="name" placeholder="Your Name" required>
+ 
+<input type="email" name="email" placeholder="Your Email" required>
+ 
+<textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+ 
+<button type="submit" class="send-btn">Send Message</button>
+ 
+</form>
+ 
+</div>
+ 
+</div>
+ 
+ 
+<!-- ================= INTERNSHIP EXPERIENCE ================= -->
+ 
+<section class="experience">
+ 
+<h2>Professional Experience</h2>
+ 
+<div class="experience-container">
+ 
+<!-- LEFT SIDE CONTENT -->
+ 
+<div class="experience-text">
+ 
+<h3>DevOps Intern – ADP</h3>
+ 
+<p>
+Worked as a DevOps Intern at ADP, contributing to deployment workflows,
+automation pipelines, and infrastructure management. Collaborated with
+engineering teams to improve development and deployment efficiency.
+</p>
+ 
+<ul>
+<li>Assisted in CI/CD pipeline automation</li>
+<li>Worked with Docker containers for deployment</li>
+<li>Collaborated with DevOps engineers on infrastructure tasks</li>
+<li>Learned production-level DevOps workflows</li>
+</ul>
+ 
+<div class="tech-stack">
+<span>Docker</span>
+<span>Jenkins</span>
+<span>Kubernetes</span>
+<span>Terraform</span>
+<span>Prometheus</span>
+</div>
+ 
+</div>
+ 
+ 
+<!-- RIGHT SIDE SCROLLING IMAGES -->
+ 
+<div class="experience-images">
+ 
+<div class="image-track">
+ 
+<img src="images/adp1.jpeg" alt="Working at ADP Office " onclick="openImage(this)">
+<img src="images/adp2.jpeg" alt="My Devops team " onclick="openPopup(this)">
+<img src="images/adp3.jpeg" alt="ADP joining kit " onclick="openPopup(this)">
+<img src="images/adp4.jpeg" alt="Our director and manager " onclick="openPopup(this)">
+<img src="images/adp5.jpeg" alt="GPT interns for 2025 " onclick="openPopup(this)">
+ 
+<!-- duplicate images for smooth scroll -->
+ 
+<img src="images/adp1.jpeg" alt="Working at ADP Office " onclick="openImage(this)">
+<img src="images/adp2.jpeg" alt="My devops team " onclick="openPopup(this)">
+<img src="images/adp3.jpeg" alt="ADP joining kit " onclick="openPopup(this)">
+<img src="images/adp4.jpeg" alt="Our director and manager " onclick="openPopup(this)">
+<img src="images/adp5.jpeg" alt="GPT interns for 2025 " onclick="openPopup(this)">
+ 
+</div>
+ 
+</div>
+ 
+</section>
+ 
+ 
+<!-- IMAGE POPUP -->
+ 
+<div id="imagePopup" class="popup">
+ 
+ 
+<img id="popupImg">
+ 
+<p id="popupText"></p>
+ 
+</div>
+ 
+ 
+ 
+<!-- SKILLS -->
+ 
+<section class="skills">
+  <h2>Skills</h2>
+  <div class="skill-grid">
+    <div class="skill"><i class="fa-brands fa-linux"></i><span>Linux</span></div>
+    <div class="skill"><i class="fa-solid fa-network-wired"></i><span>Networking</span></div>
+    <div class="skill"><i class="fa-solid fa-robot"></i><span>Automation</span></div>
+    <div class="skill"><i class="fa-solid fa-chart-line"></i><span>Monitoring</span></div>
+    <div class="skill"><i class="fa-solid fa-scroll"></i><span>Scripting</span></div>
+    <div class="skill"><i class="fa-solid fa-box"></i><span>Containers</span></div>
+    <div class="skill"><i class="fa-solid fa-cloud"></i><span>Cloud Infra</span></div>
+    <div class="skill"><i class="fa-solid fa-code-branch"></i><span>Version Control</span></div>
+    <div class="skill"><i class="fa-solid fa-shield-halved"></i><span>DevSecOps</span></div>
+    <div class="skill"><i class="fa-solid fa-gears"></i><span>CI/CD</span></div>
+    <div class="skill"><i class="fa-solid fa-server"></i><span>Infrastructure</span></div>
+    <div class="skill"><i class="fa-solid fa-terminal"></i><span>Bash/Shell</span></div>
+  </div>
+</section>
+ 
+ 
+ 
+<!-- DEVOPS TOOLS -->
+ 
+<section class="tools">
+  <h2>DevOps Tools</h2>
+  <div class="tools-grid">
+    <div class="tool"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+    <div class="tool"><i class="fa-solid fa-dharmachakra"></i><span>Kubernetes</span></div>
+    <div class="tool"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+    <div class="tool"><i class="fa-solid fa-code-branch"></i><span>Terraform</span></div>
+    <div class="tool"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+    <div class="tool"><i class="fa-solid fa-infinity"></i><span>Jenkins</span></div>
+    <div class="tool"><i class="fa-solid fa-hat-wizard"></i><span>Helm</span></div>
+    <div class="tool"><i class="fa-solid fa-fire"></i><span>Prometheus</span></div>
+    <div class="tool"><i class="fa-solid fa-rotate"></i><span>ArgoCD</span></div>
+    <div class="tool"><i class="fa-solid fa-bug-slash"></i><span>SonarQube</span></div>
+    <div class="tool"><i class="fa-solid fa-diagram-project"></i><span>Puppet</span></div>
+    <div class="tool"><i class="fa-solid fa-chart-area"></i><span>Grafana</span></div>
+    <div class="tool"><i class="fa-solid fa-anchor"></i><span>Ansible</span></div>
+    <div class="tool"><i class="fa-brands fa-github"></i><span>GitHub Actions</span></div>
+    <div class="tool"><i class="fa-solid fa-cube"></i><span>Vagrant</span></div>
+    <div class="tool"><i class="fa-solid fa-vault"></i><span>Vault</span></div>
+  </div>
+</section>
+ 
+ 
+ 
+<!-- PROJECTS -->
+ 
+<section class="projects" id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<div class="card">
+<div class="card-tag">Cloud · Deployment</div>
+<h3>Containerized Portfolio on EC2</h3>
+<p>
+Dockerized a personal portfolio website and deployed it on AWS EC2.
+Configured the container runtime, exposed ports, and hosted it live
+on the cloud with a public IP.
+</p>
+<div class="card-tools">
+  <span>Docker</span><span>AWS EC2</span><span>Linux</span>
+</div>
+<a href="https://github.com/sathwikreddy12/containerized-portfolio-EC2"
+   target="_blank" class="card-link">
+  <i class="fa-brands fa-github"></i> View on GitHub
+</a>
+</div>
+
+<div class="card">
+<div class="card-tag">CI/CD · Automation</div>
+<h3>Maven CI/CD Pipeline</h3>
+<p>
+Built a full CI/CD pipeline using Jenkins and Maven to automate
+build, test, and deployment stages. Integrated source control triggers
+for continuous delivery on every commit.
+</p>
+<div class="card-tools">
+  <span>Jenkins</span><span>Maven</span><span>CI/CD</span><span>Git</span>
+</div>
+<a href="https://github.com/sathwikreddy12/Maven-CICD-pipeline"
+   target="_blank" class="card-link">
+  <i class="fa-brands fa-github"></i> View on GitHub
+</a>
+</div>
+
+<div class="card">
+<div class="card-tag">Full Stack · DevOps</div>
+<h3>Deploying MERN Application</h3>
+<p>
+Deployed a full-stack MERN application using Docker containers.
+Managed frontend, backend, and database services together with
+container networking and environment configuration.
+</p>
+<div class="card-tools">
+  <span>Docker</span><span>MongoDB</span><span>Node.js</span><span>React</span>
+</div>
+<a href="https://github.com/sathwikreddy12/deploying-mern-application"
+   target="_blank" class="card-link">
+  <i class="fa-brands fa-github"></i> View on GitHub
+</a>
+</div>
+
+<div class="card">
+<div class="card-tag">System Design · Microservices</div>
+<h3>Saga Pattern Demo</h3>
+<p>
+Implemented the Saga design pattern to manage distributed transactions
+across microservices. Demonstrates how to handle failures and maintain
+data consistency without a central database using choreography-based
+event flows.
+</p>
+<div class="card-tools">
+  <span>Microservices</span><span>Saga Pattern</span><span>Java</span><span>Event-Driven</span>
+</div>
+<a href="https://github.com/sathwikreddy12/sagaDemo"
+   target="_blank" class="card-link">
+  <i class="fa-brands fa-github"></i> View on GitHub
+</a>
+</div>
+
+<div class="card">
+<div class="card-tag">System Design · Orchestration</div>
+<h3>Conductor Workflow Engine</h3>
+<p>
+Built and configured workflows using Netflix Conductor, an orchestration
+engine for microservices. Designed multi-step distributed workflows with
+task definitions, retries, and conditional branching to coordinate
+services reliably at scale.
+</p>
+<div class="card-tools">
+  <span>Netflix Conductor</span><span>Workflow</span><span>Orchestration</span><span>Microservices</span>
+</div>
+<a href="https://github.com/sathwikreddy12/conductor-workflow"
+   target="_blank" class="card-link">
+  <i class="fa-brands fa-github"></i> View on GitHub
+</a>
+</div>
+
+</div>
+
+</section>
+ 
+ 
+ 
+<!-- GITHUB -->
+ 
+<section class="github" id="contact">
+ 
+<h2>GitHub Activity</h2>
+ 
+<p>Check my DevOps projects and infrastructure work.</p>
+ 
+<a href="#" class="github-btn">View GitHub</a>
+ 
+</section>
+ 
+ 
+ 
+<!-- FOOTER -->
+ 
+<footer>
+<p>Built with ❤️ by <span>Sathwik Reddy</span> · DevOps Engineer</p>
+<p class="footer-sub">© 2025 · All rights reserved</p>
+</footer>
+ 
+ 
+<script src="script.js"></script>
+ 
+</body>
+</html>
+ 
